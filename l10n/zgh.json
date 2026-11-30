@@ -19,6 +19,11 @@
 	"privacy-policy": "ⵜⴰⵙⵔⵜⵉⵜ ⵏ ⵜⵉⵏⵏⵓⵜⵍⴰ",
 	"search-input-button": "ⵔⵣⵓ",
 	"other-languages-label": "ⵜⵓⵜⵍⴰⵢⵉⵏ ⵏⵏⵉⴹⵏ",
+	"all-languages-nav-label": "ⵜⵓⵜⵍⴰⵢⵉⵏ ⴰⴽⴽⵯ",
+	"wikimedia-org-our-projects": "ⵉⵙⵏⴼⴰⵕⵏ ⵏⵏⵖ",
+	"wikimedia-org-projects-reference": "ⴰⵙⴰⵖⵓⵍ",
+	"wikimedia-org-contact": "ⴰⵡⴰⴹ",
+	"wikimedia-org-contact-link": "ⴰⵡⴰⴹ",
 	"wiki": {
 		"name": "ⵡⵉⴽⵉⴱⵉⴷⵢⴰ",
 		"slogan": "ⵜⴰⵙⴰⵏⴰⵢⵜ ⵜⵉⵍⴻⵍⵍⵉⵜ",
@@ -29,18 +34,22 @@
 		"app-links": {
 			"title": "ⴰⴳⵎ ⵡⵉⴽⵉⴱⵉⴷⵢⴰ ⵉ ⵡⴰⵏⴷⵔⵓⵢⴷ ⵏⵖ ⵢⵓⵙ",
 			"description": "ⴰⵔⵉ ⵉⵎⴳⵔⴰⴷⵏ ⵏⴽ ⵢⵓⴼⵏ ⵃⵎⴰ ⴰⴷ ⵜⵏ ⵜⵖⵔⴷ ⵎⵉⵏ ⴰⵏⵜⵉⵔⵏⵉⵜ, ⵎⵢⴰⴽⵓⴷ ⵜⴰⵍⴳⴰⵎⵜ ⵏ ⵜⵖⵔⵉ ⵏⴽ ⵏⴳⵔ ⵡⴰⵍⵍⴰⵍⵏ ⵜⵙⵏⴼⵍⴷ ⵜⵓⵔⵉⵎⵜ ⵏ ⵜⵖⵔⵉ ⵏⴽ ⴷ ⵜⵙⵏⵙⵉ ⵜⵓⵏⵚⵉⴱⵜ ⵏ ⵡⵉⴽⵉⴱⵉⴷⵢⴰ.",
+			"google-store": "ⵜⴰⵣⴰⵖⴰ ⵏ ⴳⵓⴳⵍ ⴱⵍⴰⵢ",
+			"apple-store": "ⵜⴰⵣⴰⵖⴰ ⵏ ⵜⵙⵏⵙⵉ ⵏ ⴰⴱⴱⵍ",
 			"url": "https://en.wikipedia.org/wiki/List_of_Wikipedia_mobile_applications"
 		}
 	},
 	"wiktionary": {
 		"name": "ⵡⵉⴽⵉⵎⴰⵡⴰⵍ",
 		"slogan": "ⴰⵎⴰⵡⴰⵍ ⵉⵍⴻⵍⵍⵉ",
-		"entries": "ⵉⵎⴳⵔⴰⴷⵏ"
+		"entries": "ⵉⵎⴳⵔⴰⴷⵏ",
+		"search-input-label": "ⵔⵣⵓ ⵡⵉⴽⵉⵎⴰⵡⴰⵍ"
 	},
 	"wikibooks": {
 		"name": "ⵡⵉⴽⵉⴷⵍⵉⵙⵏ",
 		"slogan": "ⵉⴷⵍⵉⵙⵏ ⵉⵙⴳⵎⴰⵏⵏ ⵉⵍⴻⵍⵍⵉⵏ",
-		"entries": "ⵜⴰⵙⵏⵉⵡⵉⵏ"
+		"entries": "ⵜⴰⵙⵏⵉⵡⵉⵏ",
+		"search-input-label": "ⵔⵣⵓ ⵡⵉⴽⵉⴷⵍⵉⵙⵏ"
 	},
 	"wikinews": {
 		"name": "ⵡⵉⴽⵉⵏⵖⵎⵉⵙⵏ",
