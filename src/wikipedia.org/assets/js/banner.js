@@ -76,23 +76,9 @@
 		} );
 
 	}
-	// Variants
-	const bannerNumber = Math.random();
-	let bannerVariant;
-	if ( bannerNumber >= 0.67 ) {
-		bannerEl.classList.add( 'banner-control' );
-		bannerVariant = 'Matcha';
-	} else if ( bannerNumber > 0.33 && bannerNumber < 0.67 ) {
-		bannerEl.classList.add( 'banner-variant1' );
-		bannerVariant = 'Peach';
-	} else {
-		bannerEl.classList.add( 'banner-variant2' );
-		bannerVariant = 'Plum';
-	}
 	bannerLinkEl.forEach( ( link ) => {
 		link.href = 'https://donate.wikimedia.org/?wmf_medium=portal&wmf_campaign=portalBanner';
 		link.href += '&wmf_source=' + bannerEl.id;
-		link.href += bannerVariant;
 		link.href += '&uselang=en';
 		link.href += '&appeal=SupportingWikipedia';
 		link.target = '_blank';

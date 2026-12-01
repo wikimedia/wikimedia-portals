@@ -143,7 +143,7 @@ body.overlay-banner-open .overlay-banner-main {
 	clear: both;
 	margin-bottom: 12px;
 	padding: 10px 15px;
-	background-color: #d0dfb9;
+	background-color: #f7d9c9;
 	color: #000;
 	border-radius: 1.5em;
 	font-size: 1.6rem;
@@ -270,7 +270,7 @@ body.overlay-banner-open .overlay-banner-main {
 .overlay-banner-main-amounts,
 .overlay-banner-main-frequency {
 	position: relative;
-	background-color: #e3ecd5;
+	background-color: #fff1e9;
 	padding: 15px 15px;
 	border-radius: 1.5em;
 	margin-bottom: 10px;
@@ -338,11 +338,11 @@ body.overlay-banner-open .overlay-banner-main {
 	left: 0;
 	bottom: -500px;
 	z-index: 9999;
-	background: #d0dfb9;
+	background-color: #fff1e9;
 	display: flex;
 	justify-content: flex-start;
 	align-items: center;
-	border-top: 2px solid #92ba56;
+	border-top: 2px solid #f7d9c9;
 	box-shadow: 0 -2px 10px 0 rgba( 0, 0, 0, 0.25 );
 	transition: all 300ms ease;
 }
@@ -597,37 +597,6 @@ p.smallprint {
 	font-size: 1.2rem;
 }
 
-/* colour variants */
-
-.banner.banner-variant1 .overlay-banner-main-message {
-	background-color: #f7d9c9;
-}
-
-.banner.banner-variant1 .overlay-banner-main-amounts,
-.banner.banner-variant1 .overlay-banner-main-frequency {
-	background-color: #fff1e9;
-}
-
-.banner.banner-variant1 .overlay-banner-mini {
-	border-top-color: #f7d9c9;
-	background-color: #fff1e9;
-}
-
-.banner.banner-variant2 .overlay-banner-main-message {
-	background-color: #5b2a4a;
-	color: #fff;
-}
-
-.banner.banner-variant2 .overlay-banner-main-amounts,
-.banner.banner-variant2 .overlay-banner-main-frequency {
-	background-color: #d7bacd;
-}
-
-.banner.banner-variant2 .overlay-banner-mini {
-	border-top-color: #5b2a4a;
-	background-color: #d7bacd;
-}
-
 /* screen reader visibility */
 .sr-only {
 	border: 0 !important;
@@ -656,11 +625,11 @@ p.smallprint {
 	}
 
 	.overlay-banner-main-header a {
-		color: #92ba56;
+		color: #f7d9c9;
 	}
 
 	.overlay-banner-main-message-subheading {
-		color: #d0dfb9;
+		color: #fff1e9;
 	}
 
 	.overlay-banner-main-message {
@@ -670,7 +639,7 @@ p.smallprint {
 
 	.overlay-banner-main-amounts,
 	.overlay-banner-main-frequency {
-		background-color: #282828;
+		background-color: #3f3f3f;
 	}
 
 	.overlay-banner-main .banner-button {
@@ -682,8 +651,8 @@ p.smallprint {
 	.overlay-banner-main .banner-button:hover,
 	.overlay-banner-main .banner-button:focus {
 		color: #000;
-		background-color: #92ba56;
-		border: 1px solid #92ba56;
+		background-color: #f7d9c9;
+		border: 1px solid #f7d9c9;
 	}
 
 	.overlay-banner-main .banner-button:focus,
@@ -694,13 +663,13 @@ p.smallprint {
 	}
 
 	.overlay-banner-main .banner-button.selected {
-		background-color: #92ba56;
-		border-color: #92ba56;
+		background-color: #f7d9c9;
+		border-color: #f7d9c9;
 		color: #000;
 	}
 
 	.overlay-banner-main-footer-identity {
-		color: #d0dfb9;
+		color: #fff1e9;
 	}
 
 	.overlay-banner-main-footer-identity svg {
@@ -708,7 +677,7 @@ p.smallprint {
 	}
 
 	.overlay-banner-main .button-collapse {
-		color: #92ba56;
+		color: #f7d9c9;
 	}
 
 	.overlay-banner-mini {
@@ -717,7 +686,7 @@ p.smallprint {
 	}
 
 	.overlay-banner-mini-message h3 {
-		color: #d0dfb9;
+		color: #f7d9c9;
 	}
 
 	.overlay-banner-mini-message p {
@@ -741,8 +710,8 @@ p.smallprint {
 	.overlay-banner-mini .frb-submit:hover,
 	.overlay-banner-mini .frb-submit:focus {
 		color: #000;
-		background-color: #92ba56;
-		border: 1px solid #92ba56;
+		background-color: #f7d9c9;
+		border: 1px solid #f7d9c9;
 	}
 
 	.overlay-banner-mini .frb-submit:focus,
@@ -787,8 +756,9 @@ p.smallprint {
 	}
 
 	.frb-iad-dialog .frb-dialog-action {
-		border: solid 1px #92ba56;
-		background-color: #92ba56;
+		border: solid 1px #f7d9c9;
+		background-color: #f7d9c9;
+		color: #000;
 	}
 
 	.frb-dialog-back {
@@ -797,80 +767,5 @@ p.smallprint {
 
 	.frb-iad-dialog::backdrop {
 		background: #000000a6;
-	}
-
-	/* colour variants */
-
-	.banner.banner-variant1 .overlay-banner-main-message {
-		background-color: #3f3f3f;
-	}
-
-	.banner.banner-variant1 .overlay-banner-main-amounts,
-	.banner.banner-variant1 .overlay-banner-main-frequency {
-		background-color: #3f3f3f;
-	}
-
-	.banner.banner-variant1 .overlay-banner-mini {
-		border-top-color: #f7d9c9;
-		background-color: #121212;
-	}
-
-	.banner.banner-variant1 .overlay-banner-main-header a,
-	.banner.banner-variant1 .overlay-banner-mini-message h3,
-	.banner.banner-variant1 .overlay-banner-main .button-collapse {
-		color: #f7d9c9;
-	}
-
-	.banner.banner-variant1 .overlay-banner-main-message-subheading {
-		color: #fff1e9;
-	}
-
-	.banner.banner-variant1 .overlay-banner-mini .frb-submit:hover,
-	.banner.banner-variant1 .overlay-banner-mini .frb-submit:focus {
-		color: #000;
-		background-color: #f7d9c9;
-		border: 1px solid #f7d9c9;
-	}
-
-	.banner.banner-variant1 .overlay-banner-mini .frb-submit:hover,
-	.banner.banner-variant1 .overlay-banner-mini .frb-submit:focus,
-	.banner.banner-variant1 .overlay-banner-main .banner-button:hover,
-	.banner.banner-variant1 .overlay-banner-main .banner-button:focus,
-	.banner.banner-variant1 .overlay-banner-main .banner-button.selected {
-		color: #000;
-		background-color: #f7d9c9;
-		border: 1px solid #f7d9c9;
-	}
-
-	.banner.banner-variant2 .overlay-banner-main-message {
-		background-color: #3f3f3f;
-		color: #fff;
-	}
-
-	.banner.banner-variant2 .overlay-banner-main-amounts,
-	.banner.banner-variant2 .overlay-banner-main-frequency {
-		background-color: #3f3f3f;
-	}
-
-	.banner.banner-variant2 .overlay-banner-mini {
-		border-top-color: #d7bacd;
-		background-color: #121212;
-	}
-
-	.banner.banner-variant2 .overlay-banner-main-header a,
-	.banner.banner-variant2 .overlay-banner-main-message-subheading,
-	.banner.banner-variant2 .overlay-banner-mini-message h3,
-	.banner.banner-variant2 .overlay-banner-main .button-collapse {
-		color: #d7bacd;
-	}
-
-	.banner.banner-variant2 .overlay-banner-mini .frb-submit:hover,
-	.banner.banner-variant2 .overlay-banner-mini .frb-submit:focus,
-	.banner.banner-variant2 .overlay-banner-main .banner-button:hover,
-	.banner.banner-variant2 .overlay-banner-main .banner-button:focus,
-	.banner.banner-variant2 .overlay-banner-main .banner-button.selected {
-		color: #fff;
-		background-color: #5b2a4a;
-		border: 1px solid #5b2a4a;
 	}
 }
