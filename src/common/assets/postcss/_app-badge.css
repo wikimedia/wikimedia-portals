@@ -4,43 +4,131 @@
 
 .app-badges .footer-sidebar-content {
 	background-color: var( --background-color-interactive-subtle );
+	border-radius: var( --border-radius-base );
 }
 
 .app-badges .footer-sidebar-text {
-	padding-top: 0.8rem;
-	padding-bottom: 0.8rem;
+	padding: var( --spacing-400 ) var( --spacing-100 ) var( --spacing-100 );
+}
+
+.app-badges .footer-sidebar-text strong {
+	font-size: var( --font-size-xx-large );
+}
+
+.app-badges .footer-sidebar-text p {
+	margin: var( --spacing-25 ) 0 var( --spacing-75 );
 }
 
 .app-badges .sprite.footer-sidebar-icon {
-	top: 0.8rem;
+	top: calc( var( --spacing-100 ) - var( --spacing-12 ) );
+	left: calc( var( --spacing-100 ) - var( --spacing-12 ) );
 }
 
+/* Same gap between the badges whether side by side or wrapped onto separate
+   lines, without flexbox. Each badge floats with a top and left margin, and the
+   list pulls back by the same amount so the outer edges stay flush. */
 .app-badges ul {
-	margin: 0;
+	margin: calc( -1 * var( --spacing-50 ) ) 0 0 calc( -1 * var( --spacing-50 ) );
 	padding: 0;
 	list-style-type: none;
 }
 
+/* Contain the floated badges */
+.app-badges ul::after {
+	content: '';
+	display: table;
+	clear: both;
+}
+
 .app-badge {
-	display: inline-block;
+	float: left;
+	margin: var( --spacing-50 ) 0 0 var( --spacing-50 );
+}
+
+/* Mirror the layout for right-to-left languages */
+[ dir='rtl' ] .app-badges ul {
+	margin: calc( -1 * var( --spacing-50 ) ) calc( -1 * var( --spacing-50 ) ) 0 0;
+}
+
+[ dir='rtl' ] .app-badge {
+	float: right;
+	margin: var( --spacing-50 ) var( --spacing-50 ) 0 0;
 }
 
 .app-badge a {
+	display: block;
 	color: transparent;
 }
 
+.app-badge .sprite {
+	display: block;
+}
+
+/* Download button, shown instead of the badges on Android and iOS
+   (see mobile-app-platform.js). There is one per store; only the one for the
+   visitor's platform is shown. Styled as a Codex primary progressive button. */
+.app-download-button {
+	display: none;
+	box-sizing: border-box;
+	width: 100%;
+	min-height: var( --min-size-interactive-pointer );
+	padding: var( --spacing-50 ) var( --spacing-75 );
+	border: 0;
+	border-radius: var( --border-radius-base );
+	background-color: var( --background-color-progressive );
+	color: var( --color-inverted-fixed );
+	font-weight: var( --font-weight-bold );
+	line-height: var( --line-height-small );
+	text-align: center;
+	text-decoration: none;
+	transition-property: var( --transition-property-base );
+	transition-duration: var( --transition-duration-medium );
+}
+
+/* Keep the label white and un-underlined; the base a:hover, a:active and a:focus
+   rules would otherwise underline it or turn it blue */
+.app-download-button:hover,
+.app-download-button:active,
+.app-download-button:focus {
+	color: var( --color-inverted-fixed );
+	text-decoration: none;
+}
+
+.app-download-button:hover {
+	background-color: var( --background-color-progressive--hover );
+}
+
+.app-download-button:active {
+	background-color: var( --background-color-progressive--active );
+}
+
+.app-download-button:focus-visible {
+	outline: 1px solid transparent;
+	border-color: var( --border-color-progressive--focus );
+	box-shadow: var( --box-shadow-inset-small ) var( --box-shadow-color-inverted ), 0 0 0 1px var( --box-shadow-color-progressive--focus );
+	text-decoration: none;
+}
+
+/* On Android and iOS the Download button replaces the badges and the Learn more link */
+[ data-mobile-app-platform='android' ] .app-badges ul,
+[ data-mobile-app-platform='ios' ] .app-badges ul,
+[ data-mobile-app-platform='android' ] .app-links-learn-more,
+[ data-mobile-app-platform='ios' ] .app-links-learn-more {
+	display: none;
+}
+
+/* Each platform gets the button that links straight to its own store */
+[ data-mobile-app-platform='android' ] .app-download-button-android,
+[ data-mobile-app-platform='ios' ] .app-download-button-ios {
+	display: block;
+}
+
 @media screen and ( max-width: 768px ) {
-	.app-badges .footer-sidebar-content {
-		text-align: center;
+	.app-badges .footer-sidebar-text {
+		text-align: left;
 	}
 
 	.app-badges .sprite.footer-sidebar-icon {
-		display: inline-block;
-		position: relative;
-		margin: 0;
-		top: -3px;
-		left: 0;
-		vertical-align: middle;
-		transform: scale( 0.7 );
+		position: absolute;
 	}
 }

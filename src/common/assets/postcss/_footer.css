@@ -81,26 +81,6 @@
 		padding-top: 1.28rem;
 	}
 
-	.footer .footer-sidebar {
-		order: 1;
-	}
-
-	.footer .other-projects {
-		order: 2;
-	}
-
-	.footer .app-badges {
-		order: 3;
-	}
-
-	.footer hr {
-		order: 4;
-	}
-
-	.footer .site-license {
-		order: 5;
-	}
-
 	.footer-sidebar {
 		width: 100%;
 	}

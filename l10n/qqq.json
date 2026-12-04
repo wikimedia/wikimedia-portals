@@ -57,7 +57,9 @@
 			"description": "Description of the Wikipedia mobile apps",
 			"google-store": "Title of the Google Play Store",
 			"apple-store": "Title of the Apple App Store",
-			"url": "The URL of an article that lists all available Wikipedia apps. The link URL should be <code><nowiki>https://(your language code).wikipedia.org/wiki/List_of_Wikipedia_mobile_applications</nowiki></code> when available.\n\nThe English Wikipedia page is https://en.wikipedia.org/wiki/List_of_Wikipedia_mobile_applications"
+			"url": "The language-specific URL for the Wikipedia apps microsite, with appropriate wprov query param.",
+			"learn-more": "Link text at the end of the Wikipedia app description, linking to the Wikipedia apps website.\n{{Identical|Learn more}}",
+			"download": "Label for the button that downloads the Wikipedia app. Shown instead of the store badges on Android and iOS devices.\n{{Identical|Download}}"
 		}
 	},
 	"wiktionary": {
