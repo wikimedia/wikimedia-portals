@@ -1,9 +1,22 @@
 {
 	"@metadata": {
 		"authors": [
+			"SparrowQ",
 			"ToluAyo"
 		]
 	},
 	"language-name": "राजस्थानी",
-	"language-name-romanized": "राजस्थानी"
+	"language-name-romanized": "राजस्थानी",
+	"footer-donate": "थै दान रै साथै म्हारै काम नै समर्थन दे सको हो।",
+	"license": "यो पेज <a href='https://creativecommons.org/licenses/by-sa/4.0/'>क्रिएटिव कॉमन्स एट्रिब्यूशन-शेयरअलाइक लाइसेंस</a> रै तहत उपलब्ध है।",
+	"terms": "उपयोग री शर्तां",
+	"privacy-policy": "गोपनीयता नीति",
+	"search-input-button": "खोज",
+	"other-languages-label": "दूजी भासावां",
+	"top-ten-nav-label": "चोखी भाषावां",
+	"all-languages-nav-label": "सगळी भाषावां",
+	"other-projects-nav-label": "दूजी परियोजनावां",
+	"wikimedia-org-welcome": "पधारो सा! विकिमीडिया आंदोलण दुनियाभर रै लोगां, परियोजनावां अर गतिविधियां रो एक समुदाय है जको ग्यान नै मुक्त रूप सूं रचण अर बांटण सारू मिल'र काम करै।",
+	"wikimedia-org-welcome-subtitle": "सगळो ग्यान हर किणी नै अर हर ठौड़ मिळ सकै, इण काम में म्हारै साथै जुड़ो।",
+	"wikimedia-org-our-projects": "आपणी परियोजनावां"
 }

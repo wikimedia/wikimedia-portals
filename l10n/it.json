@@ -55,11 +55,13 @@
 		"language-button-text": "Leggi Wikipedia nella tua lingua",
 		"footer-description": "Wikipedia è ospitata dalla Wikimedia Foundation, un'organizzazione non-profit che ospita anche una serie di altri progetti.",
 		"app-links": {
-			"title": "Scarica Wikipedia per Android o iOS",
+			"title": "Scarica l'app di Wikipedia",
 			"description": "Salva le tue voci preferite da leggere offline, sincronizza i tuoi elenchi di lettura su tutti i dispositivi e personalizza la tua esperienza di lettura con l'applicazione ufficiale di Wikipedia.",
 			"google-store": "Google Play Store",
 			"apple-store": "Apple App Store",
-			"url": "https://it.wikipedia.org/wiki/Lista_di_applicazioni_mobile_di_Wikipedia"
+			"url": "https://apps.wikipedia.org/?wprov=ptmw1",
+			"learn-more": "Ulteriori informazioni",
+			"download": "Scarica"
 		}
 	},
 	"wiktionary": {
