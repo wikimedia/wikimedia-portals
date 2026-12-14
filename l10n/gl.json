@@ -44,11 +44,13 @@
 		"language-button-text": "Le a Wikipedia na túa lingua",
 		"footer-description": "Wikipedia está aloxada pola Fundación Wikimedia, unha organización sen ánimo de lucro que tamén abrangue moitos outros proxectos.",
 		"app-links": {
-			"title": "Descargar Wikipedia para Android ou iOS",
+			"title": "Descarga a aplicación da Wikipedia",
 			"description": "Garda os teus artigos preferidos para ler sen conexión, sincroniza as túas listas de lectura entre dispositivos e personaliza a túa experiencia de lectura coa aplicación oficial da Wikipedia.",
 			"google-store": "Google Play Store",
 			"apple-store": "Apple App Store",
-			"url": "https://en.wikipedia.org/wiki/List_of_Wikipedia_mobile_applications"
+			"url": "https://apps.wikipedia.org/?wprov=ptmw1",
+			"learn-more": "Máis información",
+			"download": "Descargar"
 		}
 	},
 	"wiktionary": {

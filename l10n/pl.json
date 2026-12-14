@@ -4,6 +4,7 @@
 			"Chrumps",
 			"Kastanoto",
 			"Msz2001",
+			"PanWor",
 			"Pietrasagh",
 			"Rail",
 			"Railfail536",
@@ -15,7 +16,7 @@
 	"language-name": "Polski",
 	"language-name-romanized-sorted": "Polski",
 	"footer-donate": "Wesprzyj naszą pracę datkiem.",
-	"license": "Ta strona jest dostępna na licencji <a href='https://creativecommons.org/licenses/by-sa/4.0/deed.pl'>Creative Commons Uznanie autorstwa-Na tych samych warunkach</a>",
+	"license": "Ta strona jest dostępna na licencji <a href='https://creativecommons.org/licenses/by-sa/4.0/deed.pl'>Creative Commons: uznanie autorstwa, na tych samych warunkach</a>",
 	"terms": "Warunki użytkowania",
 	"privacy-policy": "Polityka prywatności",
 	"terms-link": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/pl",
@@ -48,11 +49,11 @@
 		"language-button-text": "Czytaj Wikipedię w swoim języku",
 		"footer-description": "Wikipedia jest hostowana przez Fundację Wikimedia, organizację non-profit, która także prowadzi szereg innych projektów.",
 		"app-links": {
-			"title": "Pobierz aplikację Wikipedii na Androida lub iOS",
+			"title": "Pobierz aplikację Wikipedii",
 			"description": "Czytaj swoje ulubione artykuły offline, zsynchronizuj listy czytania pomiędzy urządzeniami i dostosuj swoje doświadczenie, korzystając z oficjalnej aplikacji Wikipedii.",
 			"google-store": "Sklep Play",
 			"apple-store": "Sklep z aplikacjami Apple",
-			"url": "https://en.wikipedia.org/wiki/List_of_Wikipedia_mobile_applications"
+			"url": "https://apps.wikipedia.org/?wprov=ptmw1"
 		}
 	},
 	"wiktionary": {

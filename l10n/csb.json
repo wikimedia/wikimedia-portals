@@ -3,6 +3,7 @@
 		"authors": [
 			"Iketsi",
 			"Kaszeba",
+			"Orbitminis",
 			"Terrus38"
 		]
 	},
@@ -41,11 +42,13 @@
 		"language-button-text": "Czëtôj Wikipediã w swòjim jãzëkù",
 		"footer-description": "Wikipediô je hostowónô przez Fundacjã Wikimediów, òrganizacjã non-profit, jakô prowadzy téż trój jinszich projektów.",
 		"app-links": {
-			"title": "Pòbierzë Wikipediã na Androida abò iOS",
+			"title": "Pòbierzë aplikacjã Wikipediã",
 			"description": "Czëtôj swòje ùlubioné artikle offline, zsynchronizuj lëstë czëtaniégò midzë maszinama i dostosuj swòje doswiôdczenié, brëkùjącë òficjalny aplikacje Wikipedie.",
 			"google-store": "Króm Google Play",
 			"apple-store": "Króm App Store",
-			"url": "https://csb.wikipedia.org/wiki/Lësta_mòbilnëch_aplikacjów_Wikipedie"
+			"url": "https://apps.wikipedia.org/?wprov=ptmw1",
+			"learn-more": "Òwiedzë sã wicy",
+			"download": "Pòbierzë"
 		}
 	},
 	"wiktionary": {
