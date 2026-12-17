@@ -45,11 +45,12 @@
 		"language-button-text": "Lue Wikipediaa kielelläsi",
 		"footer-description": "Wikipediaa ylläpitää Wikimedia-säätiö, voittoa tavoittelematon järjestö, joka ylläpitää myös monia muita hankkeita.",
 		"app-links": {
-			"title": "Lataa Wikipedia Androidille tai iOS:lle",
+			"title": "Lataa Wikipedia-sovellus",
 			"description": "Tallenna suosikkiartikkelisi luettavaksi offline-tilassa, synkronoi lukulistasi eri laitteidesi välillä ja mukauta lukukokemustasi virallisella Wikipedia-sovelluksella.",
 			"google-store": "Google Play -kauppa",
 			"apple-store": "Apple App Store",
-			"url": "https://en.wikipedia.org/wiki/List_of_Wikipedia_mobile_applications"
+			"url": "https\n://apps.wikipedia.org/?wprov=ptmw1",
+			"learn-more": "Lisätietoja"
 		}
 	},
 	"wiktionary": {
