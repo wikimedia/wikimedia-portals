@@ -41,11 +41,13 @@
 		"language-button-text": "Liest Wikipedia an Ärer Sprooch",
 		"footer-description": "Wikipedia leeft op de Servere vun der Wikimedia Foundation, enger Organisatioun ouni Gewënnzweck, déi och fir eng Rei vun anere Projeten hir Serveren zur Verfügung stellt.",
 		"app-links": {
-			"title": "Wikipedia fir Android oder iOS eroflueden",
+			"title": "Luet d'Wikipedia-App erof",
 			"description": "Späichert Är Lieblingsartikelen fir se offline ze liesen, synchroniséiert Är Lieslëscht tëschent den Apparater a personaliséiert Äert Lieserliefness mat der offizielle Wikipedia App.",
 			"google-store": "Google Play Store",
 			"apple-store": "Apple App Store",
-			"url": "https://en.wikipedia.org/wiki/List_of_Wikipedia_mobile_applications"
+			"url": "https://apps.wikipedia.org/?wprov=ptmw1",
+			"learn-more": "Méi gewuer ginn",
+			"download": "Eroflueden"
 		}
 	},
 	"wiktionary": {
